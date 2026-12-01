@@ -12,6 +12,8 @@ excerpt: "facilitating community engagement and expression through the arts"
 # Upcoming Events
 {: .text-center}
 
+**Giving Tuesday** [Donate This Week](/donate/
+    ){: .btn .btn--success .btn--large}<br>
 WRITE ON! **Thursday, December 3rd 1:00pm-3:30pm**
   at the Merriweather Library [Sign Up/Info](
   https://kindfools.org/writeon/){: .btn .btn--success}<br>
