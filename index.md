@@ -12,20 +12,19 @@ excerpt: "facilitating community engagement and expression through the arts"
 # Upcoming Events
 {: .text-center}
 
-**Giving Tuesday** [Donate This Week](/donate/
+**Please support our annual appeal** [Donate This Week](/donate/
     ){: .btn .btn--success .btn--large}<br>
-WRITE ON! **Thursday, December 3rd 1:00pm-3:30pm**
-  at the Merriweather Library [Sign Up/Info](
-  https://kindfools.org/writeon/){: .btn .btn--success}<br>
 Community Swing 6:30pm December 16th with Cami Clune [Details](
     https://www.facebook.com/communityswing){: .btn .btn--success}<br>
 Community Swing 6pm to 9pm every Wednesday (except Dec 23rd and 30th) [Details](
     https://www.facebook.com/communityswing){: .btn .btn--info}<br>
 Thank you for joining us at The Home Within [Details](
     https://www.facebook.com/events/1650566079907528/){: .btn .btn--info}<br>
+WRITE ON! - intuitive writing workshops [Info](
+  https://kindfools.org/writeon/){: .btn .btn--info}<br>
 WNY Trash Mob!'s *Party in the Park* 
     [Details](/events/partyinthepark2026/){: .btn .btn-large .btn--info}<br>
-Kind Fools' *WRITE ON - Home* - writing in your preferred language
+WRITE ON - Home - writing in your preferred language
     [Details](https://communitycanvases.org/home/){: .btn .btn--info}<br>
 Our partner - Recovery Stories [Info](
     https://communitycanvases.org/recoverystories/){: .btn .btn--info}<br>
