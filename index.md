@@ -17,7 +17,7 @@ excerpt: "facilitating community engagement and expression through the arts"
 Community Swing 6pm to 9pm every Wednesday (except Dec 23rd and 30th) [Details](
     https://www.facebook.com/communityswing){: .btn .btn--info}<br>
 WRITE ON! *Thursday, January 21st 1:00pm-3:30pm*
-  at the Merriweather Library [Sign Up/Info](/writeon/){: .btn .btn--success}<br>
+  at the Merriweather Library [Sign Up/Info](https://kindfools.org/writeon/){: .btn .btn--success}<br>
 Our partner - Recovery Stories on January 11th at 5pm [Info/Sign-up](
     https://communitycanvases.org/recoverystories/){: .btn .btn--success}<br>
 Thank you for joining us at The Home Within [Details](
